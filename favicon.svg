@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#090b1e"/>
+  <defs>
+    <mask id="c">
+      <rect width="64" height="64" fill="#fff"/>
+      <circle cx="39.5" cy="27" r="19.5" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="30.5" cy="32" r="20.5" fill="#c9a961" mask="url(#c)"/>
+  <circle cx="43" cy="23.5" r="4.6" fill="#c9a961"/>
+  <ellipse cx="43" cy="23.5" rx="9.2" ry="2.3" fill="none" stroke="#c9a961" stroke-width="1.4" transform="rotate(-24 43 23.5)"/>
+</svg>
