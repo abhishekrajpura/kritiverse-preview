@@ -1,0 +1,1 @@
+import{n}from"./analytics.C1s-Vof_.js";var t=Array.from(document.querySelectorAll(`[data-film]`));t.forEach(e=>{e.addEventListener(`play`,()=>t.filter(n=>n!==e).forEach(n=>n.pause())),e.addEventListener(`playing`,()=>n(`video_play`,{video:e.dataset.film??`testimonial`}),{once:!0})});
